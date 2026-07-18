@@ -91,7 +91,7 @@ Hospital-Management-AI-Agent/
 ## 📸 Screenshots
 
 ### 🔹 Workflow
-![Workflow](screenshots/workflow.png)
+![Workflow](screenshots/Workflow.png)
 
 ---
 
