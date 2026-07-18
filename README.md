@@ -91,25 +91,21 @@ Hospital-Management-AI-Agent/
 ## 📸 Screenshots
 
 ### 🔹 Workflow
-
 ![Workflow](screenshots/workflow.png)
 
 ---
 
 ### 🔹 Patient Intake
-
 ![Patient Intake](screenshots/patient-intake.png)
 
 ---
 
 ### 🔹 Final Output
-
 ![Final Output](screenshots/final-output.png)
 
 ---
 
 ## 🚀 Installation
-
 Clone the repository
 
 ```bash
