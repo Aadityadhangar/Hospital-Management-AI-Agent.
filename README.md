@@ -109,7 +109,7 @@ Hospital-Management-AI-Agent/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Hospital-Management-AI-Agent.git
+git clone https://github.com/Aadityadhangar/Hospital-Management-AI-Agent.git
 ```
 
 Move into the project folder
